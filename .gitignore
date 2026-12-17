@@ -2,3 +2,4 @@ instructions.txt
 notes.txt
 .env
 .venv
+__pycache__/
